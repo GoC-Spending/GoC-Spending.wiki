@@ -3,6 +3,8 @@ Some links & notes from Slack chat:
 Initial dataset:
     https://open.canada.ca/data/en/dataset/d8f85d91-7dec-4fd1-8055-483b77225d8b
 
+See list of [organizations](https://github.com/GoC-Spending/GoC-Spending/wiki/List-of-canadian-agencies-in-dataset)
+
 Industry Canada List of Corporations
 https://www.ic.gc.ca/app/scr/ccbr/search-chercher
 
