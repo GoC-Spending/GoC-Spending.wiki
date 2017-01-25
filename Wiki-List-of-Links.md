@@ -1,8 +1,9 @@
 Some links & notes from Slack chat:
 
 Initial dataset:
-https://open.canada.ca/data/en/dataset/d8f85d91-7dec-4fd1-8055-483b77225d8b
+    https://open.canada.ca/data/en/dataset/d8f85d91-7dec-4fd1-8055-483b77225d8b
 
+```
 List of agencies with data
 acoa-apeca    http://www.acoa-apeca.gc.ca/    Atlantic Canada Opportunities Agency
 cbsa-asfc    www.cbsa-asfc.gc.ca    Canada Border Services Agency
@@ -30,25 +31,38 @@ psic-ispc    www.psic-ispc.gc.ca/    Public Sector Integrity Commissioner of Can
 ssc-spc    www.ssc-spc.gc.ca    Shared Services Canada
 vac-acc    www.veterans.gc.ca    Veterans Affairs
 vrab-tacra    http://www.vrab-tacra.gc.ca/    Veterans Review and Appeal Board
+```
 
 Looks like it is missing TBS, Transport Canada, Canadian Space Agency, Environment Canada, Global Affairs Canada, Privy Council (would they be included?), PWGSC , Justice, NCC, NFB, Indigenous and Northern Affairs Canada, National Energy Board, Service Canada, StatsCan, Royal Canadian Mounted Police, Privy Council Office, Parks Canada, Infrastructure Canada, and about 100 others https://www.canada.ca/en/government/dept.html
 
-https://github.com/lchski/uo-course-data
+* https://github.com/lchski/uo-course-data
 
-https://www.ic.gc.ca/app/scr/ccbr/search-chercher
+* https://www.ic.gc.ca/app/scr/ccbr/search-chercher
 
 Local News
-http://www.obj.ca/Local/For-the-Record/2017-01-13/article-4719090/Who%26rsquo%3Bs-winning-government-contracts-in-Ottawa-and-Gatineau%3F/1
+* http://www.obj.ca/Local/For-the-Record/2017-01-13/article-4719090/Who%26rsquo%3Bs-winning-government-contracts-in-Ottawa-and-Gatineau%3F/1
 
 USA
-https://www.usaspending.gov/Pages/Default.aspx
-https://itdashboard.gov/
+* https://www.usaspending.gov/Pages/Default.aspx
+* https://itdashboard.gov/
+* http://it-dashboard.sourceforge.net/
+* http://www.usgovernmentspending.com/
+
+UK
+* http://www.ukpublicspending.co.uk/
 
 Open Data Standards/Groups
-http://www.open-contracting.org/
-http://www.open-contracting.org/data-standard/
-https://buyandsell.gc.ca/procurement-data/open-contracting-data-standard-pilot
-http://ownershiptransparency.com/
+* https://openspending.org
+* http://community.openspending.org/next/
+* http://www.open-contracting.org/
+* http://www.open-contracting.org/data-standard/
+* https://buyandsell.gc.ca/procurement-data/open-contracting-data-standard-pilot
+* http://ownershiptransparency.com/
+* https://opencorporates.com/
+
+Tools
+* http://www.highcharts.com/demo/treemap-large-dataset
+* http://openrefine.org/
 
 
 
