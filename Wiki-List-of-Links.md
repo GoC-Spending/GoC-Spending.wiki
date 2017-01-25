@@ -20,6 +20,8 @@ USA
 * https://itdashboard.gov/
 * http://it-dashboard.sourceforge.net/
 * http://www.usgovernmentspending.com/
+* http://fedspendingtransparency.github.io/get-involved/
+* https://github.com/fedspendingtransparency
 
 UK
 * http://www.ukpublicspending.co.uk/
