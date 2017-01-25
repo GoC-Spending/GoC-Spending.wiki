@@ -6,11 +6,11 @@ Initial dataset:
 See list of [organizations](https://github.com/GoC-Spending/GoC-Spending/wiki/List-of-canadian-agencies-in-dataset)
 
 Industry Canada List of Corporations
-https://www.ic.gc.ca/app/scr/ccbr/search-chercher
-
-* https://github.com/lchski/uo-course-data
-
 * https://www.ic.gc.ca/app/scr/ccbr/search-chercher
+* https://www.ic.gc.ca/app/scr/cc/CorporationsCanada/fdrlCrpSrch.html
+
+TBS Infobase on Government Spending
+* https://www.tbs-sct.gc.ca/ems-sgd/edb-bdd/index-eng.html#start
 
 Local News
 * http://www.obj.ca/Local/For-the-Record/2017-01-13/article-4719090/Who%26rsquo%3Bs-winning-government-contracts-in-Ottawa-and-Gatineau%3F/1
@@ -32,10 +32,13 @@ Open Data Standards/Groups
 * https://buyandsell.gc.ca/procurement-data/open-contracting-data-standard-pilot
 * http://ownershiptransparency.com/
 * https://opencorporates.com/
+* [The North American Classification System](http://www.statcan.gc.ca/eng/concepts/industry)
 
 Tools
 * http://www.highcharts.com/demo/treemap-large-dataset
 * http://openrefine.org/
+* https://launchpad.net/beautifulsoup
+* https://github.com/lchski/uo-course-data
 
 
 
