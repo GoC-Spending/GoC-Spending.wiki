@@ -45,7 +45,7 @@ Tools
 * https://launchpad.net/beautifulsoup
 * https://github.com/lchski/uo-course-data
 * https://public.tableau.com/s/
-
+* http://regexr.com/
 
 
 
