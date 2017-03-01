@@ -13,7 +13,8 @@ TBS InfoBase on Government Spending
 * [InfoBase](https://www.tbs-sct.gc.ca/ems-sgd/edb-bdd/index-eng.html#start)
 * [Inventory of Government Organizations](http://www.tbs-sct.gc.ca/ems-sgd/edb-bdd/index-eng.html#igoc)
 
- 
+Buy & Sell Awarded Contracts
+* https://buyandsell.gc.ca/procurement-data/search/site?solrsort=dds_date_award%20desc&f%5B0%5D=sm_facet_procurement_data%3Adata_data_tender_award&f%5B1%5D=sm_facet_gsin%3AS
 
 Local News
 * http://www.obj.ca/Local/For-the-Record/2017-01-13/article-4719090/Who%26rsquo%3Bs-winning-government-contracts-in-Ottawa-and-Gatineau%3F/1
