@@ -2,12 +2,14 @@ GitHub issues for each one would be a lot of work (¯\_(ツ)_/¯), so I thought 
 
 Departments and links are taken from here: https://www.canada.ca/en/treasury-board-secretariat/services/reporting-government-spending/proactive-disclosure-department-agency.html. Please add more if you know of others. (The data was, of course, scraped... if there are any anomalies, and you can fix them, please do!)
 
+If the department is in the dataset, we can assign Dataset instead of Open.
+
 | Department | Contract Page | Person Responsible |
 | ---------- | ------------- | ------------------ |
 | Agriculture and Agri-Food Canada | [Link](http://www.agr.gc.ca/eng/about-us/planning-and-reporting/proactive-disclosure/disclosure-of-contracts-over-10000/?id=1353352471596) | *Open* |
 | Atlantic Canada Opportunities Agency | [Link](http://www.acoa-apeca.gc.ca/eng/Accountability/ProactiveDisclosure/Contracts/Pages/Home.aspx) | *Open* |
 | Auditor General of Canada, Office of the | [Link](http://www.oag-bvg.gc.ca/internet/English/pd_fs_e_949.html) | *Open* |
-| Canada Border Services Agency (CBSA) | [Link](http://www.cbsa-asfc.gc.ca/pd-dp/contracts-contrats/menu-eng.html) | *Open* |
+| Canada Border Services Agency (CBSA) | [Link](http://www.cbsa-asfc.gc.ca/pd-dp/contracts-contrats/menu-eng.html) | *Dataset* |
 | Canada Economic Development for Quebec Regions | [Link](http://www.dec-ced.gc.ca/eng/disclosure/contracts/index.html) | *Open* |
 | Canada Industrial Relations Board | [Link](http://www.cirb-ccri.gc.ca/eic/site/047.nsf/eng/h_00143.html) | *Open* |
 | Canada School of Public Service | [Link](http://www.csps-efpc.gc.ca/transparency/contract/index-eng.aspx) | *Open* |
