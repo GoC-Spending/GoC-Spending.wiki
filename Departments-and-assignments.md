@@ -40,7 +40,7 @@ Departments and links are taken from here: https://www.canada.ca/en/treasury-boa
 | Environment and Climate Change Canada | [Link](http://www.ec.gc.ca/contracts-contrats/default.asp?lang=En&n=168B9233-11) | *Open* |
 | Farm Products Council of Canada | [Link](http://www.fpcc-cpac.gc.ca/index.php/en-GB/component/content/article/2-uncategorised/534-disclosure-of-contracts) | *Open* |
 | Federal Economic Development Agency of Southern Ontario | [Link](http://southernontario.gc.ca/eic/site/723.nsf/eng/00028.html) | *Open* |
-| Finance Canada, Department of | [Link](http://www.fin.gc.ca/disclose-divulgation/discl_cont-eng.asp) | *Open* |
+| Finance Canada, Department of | [Link](http://www.fin.gc.ca/disclose-divulgation/discl_cont-eng.asp) | [@souaaz](https://github.com/souaaz) |
 | Financial Consumer Agency of Canada (FCAC) | [Link](http://www.fcac-acfc.gc.ca/Eng/transparency/disclosure/Pages/Contracts-Contrats.aspx) | *Open* |
 | Financial Transaction and Reports Analysis Centre of Canada (FINTRAC) | [Link](http://www.fintrac-canafe.gc.ca/transp/PD/cd/intro-eng.asp) | *Open* |
 | Fisheries and Oceans Canada | [Link](http://www.dfo-mpo.gc.ca/pd-cp/index-eng.asp) | *Open* |
@@ -76,7 +76,7 @@ Departments and links are taken from here: https://www.canada.ca/en/treasury-boa
 | Public Service Commission of Canada | [Link](http://www.psc-cfp.gc.ca/disclosure-divulgation/cont/index-eng.htm) | *Open* |
 | Public Service Labour Relations Board | [Link](http://www.pslrb-crtfp.gc.ca/pd/cont/contracts_e.asp) | *Open* |
 | Public Service Staffing Tribunal | [Link](http://www.psst-tdfp.gc.ca/article.asp?id=2403) | *Open* |
-| Public Works and Government Services Canada | [Link](http://www.tpsgc-pwgsc.gc.ca/proactive/contrats-contracts/index-eng.html) | *Open* |
+| Public Works and Government Services Canada | [Link](http://www.tpsgc-pwgsc.gc.ca/proactive/contrats-contracts/index-eng.html) | [@toobs2017](https://github.com/toobs2017) |
 | RCMP External Review Committee | [Link](http://www.erc-cee.gc.ca/cnt/trnsprnc/cntrcts/index-eng.aspx) | *Open* |
 | Royal Canadian Mounted Police (RCMP) | [Link](http://www.rcmp-grc.gc.ca/en/disclosure-contracts) | *Open* |
 | Secretary to the Governor General, Office of the | [Link](http://www.gg.ca/document.aspx?id=13879&lan=eng) | *Open* |
@@ -90,7 +90,7 @@ Departments and links are taken from here: https://www.canada.ca/en/treasury-boa
 | Transport Canada | [Link](http://wwwapps.tc.gc.ca/Corp-Serv-Gen/2/PDC-DPC/contract/menu.aspx) | *Open* |
 | Transportation Appeal Tribunal of Canada | [Link](http://www.tatc.gc.ca/pd-cp/contract.php?lang=e) | *Open* |
 | Transportation Safety Board of Canada | [Link](http://www.tsb.gc.ca/eng/divulgation-disclosure/contrats-contracts/index.asp) | *Open* |
-| Treasury Board of Canada Secretariat | [Link](http://www.tbs-sct.gc.ca/pd-dp/dc/index-eng.asp) | *Open* |
+| Treasury Board of Canada Secretariat | [Link](http://www.tbs-sct.gc.ca/pd-dp/dc/index-eng.asp) | [@toobs2017](https://github.com/toobs2017) |
 | Veterans Affairs Canada | [Link](http://www.veterans.gc.ca/eng/department/dco10k) | *Open* |
 | Veterans Review and Appeal Board Canada | [Link](http://www.vrab-tacra.gc.ca/Proactive-Divulgation/Contracts-contrats-eng.cfm) | *Open* |
 | Western Economic Diversification Canada | [Link](http://www.wd.gc.ca/eng/112.asp) | *Open* |
