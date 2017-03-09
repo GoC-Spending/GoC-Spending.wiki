@@ -1,6 +1,6 @@
 GitHub issues for each one would be a lot of work (¯\_(ツ)_/¯), so I thought a wiki would be easier. This way we can keep track of who’s working on scrapers for what, to avoid duplication. Sign in to GitHub to edit the page, and claim departments which you’re working on. (Claiming multiple is totally fine! If you want to work on a bunch, or there’s some that are quite similar, that’d be great.)
 
-Departments and links are taken from here: https://www.canada.ca/en/treasury-board-secretariat/services/reporting-government-spending/proactive-disclosure-department-agency.html. Please add more if you know of others.
+Departments and links are taken from here: https://www.canada.ca/en/treasury-board-secretariat/services/reporting-government-spending/proactive-disclosure-department-agency.html. Please add more if you know of others. (The data was, of course, scraped... if there are any anomalies, and you can fix them, please do!)
 
 | Department | Contract Page | Person Responsible |
 | ---------- | ------------- | ------------------ |
