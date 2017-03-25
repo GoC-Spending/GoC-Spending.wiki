@@ -26,7 +26,7 @@ If the department is in the dataset, we can assign Dataset instead of Open.
 | Canadian Northern Economic Development Agency | [Link](http://www.cannor.gc.ca/prodis/cntrcts/index-eng.asp) | *Open* |
 | Canadian Nuclear Safety Commission | [Link](http://www.nuclearsafety.gc.ca/eng/transparency/contracts.cfm) | *Dataset* |
 | Canadian Radio-television and Telecommunications Commission | [Link](https://services.crtc.gc.ca/pub/ProactiveDisclosure/eng/contract/list?_ga=1.1997937.1990830204.1459366162) | *Dataset* |
-| Canadian Space Agency | [Link](http://www.asc-csa.gc.ca/eng/publications/contracts.asp) | *Open* |
+| Canadian Space Agency | [Link](http://www.asc-csa.gc.ca/eng/publications/contracts.asp) | [@toobs2017](https://github.com/toobs2017) |
 | Canadian Transportation Agency | [Link](https://www.otc-cta.gc.ca/eng/divulgation-proactive/contrat) | *Dataset* |
 | Civilian Review and Complaints Commission for the RCMP | [Link](https://www.crcc-ccetp.gc.ca/en/disclosure-contracts) | *Dataset* |
 | Commissioner for Federal Judicial Affairs, Office of the | [Link](http://www.fja-cmf.gc.ca/pd-dp/contracts-contrats/index-eng.html) | *Open* |
