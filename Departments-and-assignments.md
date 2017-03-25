@@ -82,7 +82,7 @@ If the department is in the dataset, we can assign Dataset instead of Open.
 | RCMP External Review Committee | [Link](http://www.erc-cee.gc.ca/cnt/trnsprnc/cntrcts/index-eng.aspx) | *Open* |
 | Royal Canadian Mounted Police (RCMP) | [Link](http://www.rcmp-grc.gc.ca/en/disclosure-contracts) | *Open* |
 | Secretary to the Governor General, Office of the | [Link](http://www.gg.ca/document.aspx?id=13879&lan=eng) | *Open* |
-| Service Canada | [Link](http://disclosure.servicecanada.gc.ca/introductioncdn-eng.jsp?site=3&section=2) | [@toobs2017] |
+| Service Canada | [Link](http://disclosure.servicecanada.gc.ca/introductioncdn-eng.jsp?site=3&section=2) | [@toobs2017](https://github.com/toobs2017) |
 | Shared Services Canada | [Link](http://open.canada.ca/en/search/contracts?f%5B0%5D=org_name_en%3AShared%20Services%20Canada) | *Dataset* |
 | Statistics Canada | [Link](http://www.statcan.gc.ca/about-apercu/contract-contrat/index-eng.htm) | *Dataset* |
 | Status of Women Canada | [Link](http://www.swc-cfc.gc.ca/account-resp/pd-dp/dc/index-eng.html) | *Open* |
