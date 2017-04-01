@@ -6,7 +6,7 @@ If the department is in the dataset, we can assign Dataset instead of Open.
 
 | Department | Contract Page | Person Responsible |
 | ---------- | ------------- | ------------------ |
-| Agriculture and Agri-Food Canada | [Link](http://www.agr.gc.ca/eng/about-us/planning-and-reporting/proactive-disclosure/disclosure-of-contracts-over-10000/?id=1353352471596) | *Open* |
+| Agriculture and Agri-Food Canada | [Link](http://www.agr.gc.ca/eng/about-us/planning-and-reporting/proactive-disclosure/disclosure-of-contracts-over-10000/?id=1353352471596) | [@toobs2017](https://github.com/toobs2017) |
 | Atlantic Canada Opportunities Agency | [Link](http://www.acoa-apeca.gc.ca/eng/Accountability/ProactiveDisclosure/Contracts/Pages/Home.aspx) | *Dataset* |
 | Auditor General of Canada, Office of the | [Link](http://www.oag-bvg.gc.ca/internet/English/pd_fs_e_949.html) | *Open* |
 | Canada Border Services Agency (CBSA) | [Link](http://www.cbsa-asfc.gc.ca/pd-dp/contracts-contrats/menu-eng.html) | *Dataset* |
@@ -52,8 +52,8 @@ If the department is in the dataset, we can assign Dataset instead of Open.
 | Immigration and Refugee Board of Canada | [Link](http://www.irb-cisr.gc.ca/Eng/transp/contra/Pages/index.aspx) | *Open* |
 | Indigenous and Northern Affairs Canada | [Link](http://www.ainc-inac.gc.ca/prodis/cntrcts/index-eng.asp) | *Open* |
 | Information Commissioner of Canada, Office of the | [Link](http://www.oic-ci.gc.ca/eng/proactive-disclosure-divulgation-proactive_contrats-over-10k-contrat-plus-10k.aspx) | *Open* |
-| Infrastructure Canada | [Link](http://www.infc.gc.ca/pd-dp/pdc-dpm/index-eng.php) | *Open* |
-| Innovation, Science and Economic Development Canada | [Link](http://www.ic.gc.ca/eic/site/icgc.nsf/eng/h_07035.html) | *Open* |
+| Infrastructure Canada | [Link](http://www.infc.gc.ca/pd-dp/pdc-dpm/index-eng.php) | [@toobs2017](https://github.com/toobs2017) |
+| Innovation, Science and Economic Development Canada | [Link](http://www.ic.gc.ca/eic/site/icgc.nsf/eng/h_07035.html) | [@toobs2017](https://github.com/toobs2017) |
 | Justice Canada, Department of | [Link](http://www.justice.gc.ca/eng/trans/pd-dp/contra/index.html) | *Dataset* |
 | Library and Archives of Canada | [Link](http://www.bac-lac.gc.ca/eng/transparency/proactive-disclosure/Pages/proactive-disclosure.aspx#c) | *Open* |
 | Military Grievances External Review Committee | [Link](http://mgerc-ceegm.gc.ca/pd-dp/dc/index-eng.html) | *Dataset* |
