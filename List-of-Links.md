@@ -48,6 +48,7 @@ Tools
 * https://github.com/lchski/uo-course-data
 * https://public.tableau.com/s/
 * http://regexr.com/
+* http://pythex.org/
 * https://rapidminer.com/ (GUI)
 * http://orange.biolab.si/ (GUI)
 
