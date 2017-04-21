@@ -7,7 +7,7 @@ If the department is in the dataset, we can assign Dataset instead of Open.
 | Department | Contract Page | Status |
 | ---------- | ------------- | ------------------ |
 | Agriculture and Agri-Food Canada | [Link](http://www.agr.gc.ca/eng/about-us/planning-and-reporting/proactive-disclosure/disclosure-of-contracts-over-10000/?id=1353352471596) | Parsed |
-| Atlantic Canada Opportunities Agency | [Link](http://www.acoa-apeca.gc.ca/eng/Accountability/ProactiveDisclosure/Contracts/Pages/Home.aspx) | Scraped |
+| Atlantic Canada Opportunities Agency | [Link](http://www.acoa-apeca.gc.ca/eng/Accountability/ProactiveDisclosure/Contracts/Pages/Home.aspx) | Scraped* |
 | Auditor General of Canada, Office of the | [Link](http://www.oag-bvg.gc.ca/internet/English/pd_fs_e_949.html) | *Open* |
 | Canada Border Services Agency (CBSA) | [Link](http://www.cbsa-asfc.gc.ca/pd-dp/contracts-contrats/menu-eng.html) | *Dataset* |
 | Canada Economic Development for Quebec Regions | [Link](http://www.dec-ced.gc.ca/eng/disclosure/contracts/index.html) | *Open* |
@@ -17,7 +17,7 @@ If the department is in the dataset, we can assign Dataset instead of Open.
 | Canadian Environmental Assessment Agency | [Link](http://www.ceaa-acee.gc.ca/contracts-contrats/index-eng.cfm) | *Dataset* |
 | Canadian Food Inspection Agency | [Link](http://active.inspection.gc.ca/eng/agen/proactive/contra/oviwe.asp) | *Open* |
 | Canadian Grain Commission | [Link](http://www.grainscanada.gc.ca/pd-dp/dc-dc/dc-dc-eng.htm) | *Open* |
-| Canadian Heritage | [Link](http://www.pch.gc.ca/pc-ch/dp-pd/cntrct/index-eng.cfm) | *Open* |
+| Canadian Heritage | [Link](http://www.pch.gc.ca/pc-ch/dp-pd/cntrct/index-eng.cfm) | Scraped |
 | Canadian Human Rights Commission | [Link](http://www.chrc-ccdp.ca/eng/content/contracts-over-10000) | *Dataset* |
 | Canadian Human Rights Tribunal | [Link](http://chrt-tcdp.gc.ca/NS/disclosures-divulgations/index-eng.asp) | *Open* |
 | Canadian Institutes of Health Research | [Link](http://www.cihr-irsc.gc.ca/e/25099.html) | *Dataset* |
@@ -38,17 +38,17 @@ If the department is in the dataset, we can assign Dataset instead of Open.
 | Correctional Service of Canada | [Link](http://www.csc-scc.gc.ca/text/contracts/contracts_overview-eng.shtml) | *Dataset* |
 | Courts Administration Service | [Link](http://cas-ncr-nter03.cas-satj.gc.ca/portal/page/portal/proactive_eng/contracts-contrats_eng) | *Open* |
 | Elections Canada | [Link](http://www.elections.ca/contracts/default.asp?textonly=false&lang=e) | *Open* |
-| Employment and Social Development Canada (ESDC) | [Link](http://www6.hrsdc.gc.ca/introduction.jsp?lang=eng&site=1&section=2) | *Open* |
-| Environment and Climate Change Canada | [Link](http://www.ec.gc.ca/contracts-contrats/default.asp?lang=En&n=168B9233-11) | *Open* |
+| Employment and Social Development Canada (ESDC) | [Link](http://www6.hrsdc.gc.ca/introduction.jsp?lang=eng&site=1&section=2) | Scraped |
+| Environment and Climate Change Canada | [Link](http://www.ec.gc.ca/contracts-contrats/default.asp?lang=En&n=168B9233-11) | Scraped |
 | Farm Products Council of Canada | [Link](http://www.fpcc-cpac.gc.ca/index.php/en-GB/component/content/article/2-uncategorised/534-disclosure-of-contracts) | *Dataset* |
 | Federal Economic Development Agency of Southern Ontario | [Link](http://southernontario.gc.ca/eic/site/723.nsf/eng/00028.html) | *Open* |
-| Finance Canada, Department of | [Link](http://www.fin.gc.ca/disclose-divulgation/discl_cont-eng.asp) | [@souaaz](https://github.com/souaaz) |
+| Finance Canada, Department of | [Link](http://www.fin.gc.ca/disclose-divulgation/discl_cont-eng.asp) | Parsed* |
 | Financial Consumer Agency of Canada (FCAC) | [Link](http://www.fcac-acfc.gc.ca/Eng/transparency/disclosure/Pages/Contracts-Contrats.aspx) | *Dataset* |
 | Financial Transaction and Reports Analysis Centre of Canada (FINTRAC) | [Link](http://www.fintrac-canafe.gc.ca/transp/PD/cd/intro-eng.asp) | *Dataset* |
 | Fisheries and Oceans Canada | [Link](http://www.dfo-mpo.gc.ca/pd-cp/index-eng.asp) | *Dataset* |
 | Global Affairs Canada | [Link](http://www.international.gc.ca/department-ministere/transparency-transparence/contract-contrat.aspx?lang=eng) | *Dataset* |
-| Health Canada | [Link](http://www.contracts-contrats.hc-sc.gc.ca/cfob/mssid/contractdisc.nsf/?open) | *Dataset* |
-| Immigration, Refugees and Citizenship Canada | [Link](http://www.cic.gc.ca/english/disclosure/contracts/index.asp) | *Open* |
+| Health Canada | [Link](http://www.contracts-contrats.hc-sc.gc.ca/cfob/mssid/contractdisc.nsf/?open) | Scraped* |
+| Immigration, Refugees and Citizenship Canada | [Link](http://www.cic.gc.ca/english/disclosure/contracts/index.asp) | Scraped |
 | Immigration and Refugee Board of Canada | [Link](http://www.irb-cisr.gc.ca/Eng/transp/contra/Pages/index.aspx) | *Open* |
 | Indigenous and Northern Affairs Canada | [Link](http://www.ainc-inac.gc.ca/prodis/cntrcts/index-eng.asp) | *Open* |
 | Information Commissioner of Canada, Office of the | [Link](http://www.oic-ci.gc.ca/eng/proactive-disclosure-divulgation-proactive_contrats-over-10k-contrat-plus-10k.aspx) | *Open* |
@@ -59,7 +59,7 @@ If the department is in the dataset, we can assign Dataset instead of Open.
 | Military Grievances External Review Committee | [Link](http://mgerc-ceegm.gc.ca/pd-dp/dc/index-eng.html) | *Dataset* |
 | Military Police Complaints Commission | [Link](http://www.mpcc-cppm.gc.ca/05/600/6200/index-eng.aspx) | *Dataset* |
 | NAFTA Secretariat – Canadian Section | [Link](https://www.nafta-alena.gc.ca/Default.aspx?tabid=365&language=en-US) | *Open* |
-| National Defence | [Link](http://www.admfincs.forces.gc.ca/pd-dp/dc-eng.asp) | *Dataset* |
+| National Defence | [Link](http://www.admfincs.forces.gc.ca/pd-dp/dc-eng.asp) | Scraped* |
 | National Energy Board | [Link](http://www.neb-one.gc.ca/trnsprnc/prctvdsclsr/cntrct-eng.html) | *Dataset* |
 | National Parole Board | [Link](http://open.canada.ca/en/search/contracts?f%5B0%5D=org_name_fr%3ACommission%20des%20lib%C3%A9rations%20conditionnelles%20du%20Canada) | *Dataset* |
 | National Research Council Canada | [Link](http://open.canada.ca/en/search/contracts?f%5B0%5D=org_name_en%3ANational%20Research%20Council%20Canada) | *Dataset* |
