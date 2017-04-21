@@ -4,10 +4,10 @@ Departments and links are taken from here: https://www.canada.ca/en/treasury-boa
 
 If the department is in the dataset, we can assign Dataset instead of Open.
 
-| Department | Contract Page | Person Responsible |
+| Department | Contract Page | Status |
 | ---------- | ------------- | ------------------ |
-| Agriculture and Agri-Food Canada | [Link](http://www.agr.gc.ca/eng/about-us/planning-and-reporting/proactive-disclosure/disclosure-of-contracts-over-10000/?id=1353352471596) | [@toobs2017](https://github.com/toobs2017) |
-| Atlantic Canada Opportunities Agency | [Link](http://www.acoa-apeca.gc.ca/eng/Accountability/ProactiveDisclosure/Contracts/Pages/Home.aspx) | *Dataset* |
+| Agriculture and Agri-Food Canada | [Link](http://www.agr.gc.ca/eng/about-us/planning-and-reporting/proactive-disclosure/disclosure-of-contracts-over-10000/?id=1353352471596) | Parsed |
+| Atlantic Canada Opportunities Agency | [Link](http://www.acoa-apeca.gc.ca/eng/Accountability/ProactiveDisclosure/Contracts/Pages/Home.aspx) | Scraped |
 | Auditor General of Canada, Office of the | [Link](http://www.oag-bvg.gc.ca/internet/English/pd_fs_e_949.html) | *Open* |
 | Canada Border Services Agency (CBSA) | [Link](http://www.cbsa-asfc.gc.ca/pd-dp/contracts-contrats/menu-eng.html) | *Dataset* |
 | Canada Economic Development for Quebec Regions | [Link](http://www.dec-ced.gc.ca/eng/disclosure/contracts/index.html) | *Open* |
@@ -26,7 +26,7 @@ If the department is in the dataset, we can assign Dataset instead of Open.
 | Canadian Northern Economic Development Agency | [Link](http://www.cannor.gc.ca/prodis/cntrcts/index-eng.asp) | *Open* |
 | Canadian Nuclear Safety Commission | [Link](http://www.nuclearsafety.gc.ca/eng/transparency/contracts.cfm) | *Dataset* |
 | Canadian Radio-television and Telecommunications Commission | [Link](https://services.crtc.gc.ca/pub/ProactiveDisclosure/eng/contract/list?_ga=1.1997937.1990830204.1459366162) | *Dataset* |
-| Canadian Space Agency | [Link](http://www.asc-csa.gc.ca/eng/publications/contracts.asp) | [@toobs2017](https://github.com/toobs2017) |
+| Canadian Space Agency | [Link](http://www.asc-csa.gc.ca/eng/publications/contracts.asp) | Parsed |
 | Canadian Transportation Agency | [Link](https://www.otc-cta.gc.ca/eng/divulgation-proactive/contrat) | *Dataset* |
 | Civilian Review and Complaints Commission for the RCMP | [Link](https://www.crcc-ccetp.gc.ca/en/disclosure-contracts) | *Dataset* |
 | Commissioner for Federal Judicial Affairs, Office of the | [Link](http://www.fja-cmf.gc.ca/pd-dp/contracts-contrats/index-eng.html) | *Open* |
@@ -52,8 +52,8 @@ If the department is in the dataset, we can assign Dataset instead of Open.
 | Immigration and Refugee Board of Canada | [Link](http://www.irb-cisr.gc.ca/Eng/transp/contra/Pages/index.aspx) | *Open* |
 | Indigenous and Northern Affairs Canada | [Link](http://www.ainc-inac.gc.ca/prodis/cntrcts/index-eng.asp) | *Open* |
 | Information Commissioner of Canada, Office of the | [Link](http://www.oic-ci.gc.ca/eng/proactive-disclosure-divulgation-proactive_contrats-over-10k-contrat-plus-10k.aspx) | *Open* |
-| Infrastructure Canada | [Link](http://www.infc.gc.ca/pd-dp/pdc-dpm/index-eng.php) | [@toobs2017](https://github.com/toobs2017) |
-| Innovation, Science and Economic Development Canada | [Link](http://www.ic.gc.ca/eic/site/icgc.nsf/eng/h_07035.html) | [@toobs2017](https://github.com/toobs2017) |
+| Infrastructure Canada | [Link](http://www.infc.gc.ca/pd-dp/pdc-dpm/index-eng.php) | Parsed |
+| Innovation, Science and Economic Development Canada | [Link](http://www.ic.gc.ca/eic/site/icgc.nsf/eng/h_07035.html) | Parsed |
 | Justice Canada, Department of | [Link](http://www.justice.gc.ca/eng/trans/pd-dp/contra/index.html) | *Dataset* |
 | Library and Archives of Canada | [Link](http://www.bac-lac.gc.ca/eng/transparency/proactive-disclosure/Pages/proactive-disclosure.aspx#c) | *Open* |
 | Military Grievances External Review Committee | [Link](http://mgerc-ceegm.gc.ca/pd-dp/dc/index-eng.html) | *Dataset* |
@@ -78,11 +78,11 @@ If the department is in the dataset, we can assign Dataset instead of Open.
 | Public Service Commission of Canada | [Link](http://www.psc-cfp.gc.ca/disclosure-divulgation/cont/index-eng.htm) | *Dataset* |
 | Public Service Labour Relations Board | [Link](http://www.pslrb-crtfp.gc.ca/pd/cont/contracts_e.asp) | *Open* |
 | Public Service Staffing Tribunal | [Link](http://www.psst-tdfp.gc.ca/article.asp?id=2403) | *Open* |
-| Public Works and Government Services Canada | [Link](http://www.tpsgc-pwgsc.gc.ca/proactive/contrats-contracts/index-eng.html) | [@toobs2017](https://github.com/toobs2017) |
+| Public Works and Government Services Canada | [Link](http://www.tpsgc-pwgsc.gc.ca/proactive/contrats-contracts/index-eng.html) | Parsed |
 | RCMP External Review Committee | [Link](http://www.erc-cee.gc.ca/cnt/trnsprnc/cntrcts/index-eng.aspx) | *Open* |
 | Royal Canadian Mounted Police (RCMP) | [Link](http://www.rcmp-grc.gc.ca/en/disclosure-contracts) | *Open* |
 | Secretary to the Governor General, Office of the | [Link](http://www.gg.ca/document.aspx?id=13879&lan=eng) | *Open* |
-| Service Canada | [Link](http://disclosure.servicecanada.gc.ca/introductioncdn-eng.jsp?site=3&section=2) | [@toobs2017](https://github.com/toobs2017) |
+| Service Canada | [Link](http://disclosure.servicecanada.gc.ca/introductioncdn-eng.jsp?site=3&section=2) | Parsed |
 | Shared Services Canada | [Link](http://open.canada.ca/en/search/contracts?f%5B0%5D=org_name_en%3AShared%20Services%20Canada) | *Dataset* |
 | Statistics Canada | [Link](http://www.statcan.gc.ca/about-apercu/contract-contrat/index-eng.htm) | *Dataset* |
 | Status of Women Canada | [Link](http://www.swc-cfc.gc.ca/account-resp/pd-dp/dc/index-eng.html) | *Open* |
@@ -92,7 +92,7 @@ If the department is in the dataset, we can assign Dataset instead of Open.
 | Transport Canada | [Link](http://wwwapps.tc.gc.ca/Corp-Serv-Gen/2/PDC-DPC/contract/menu.aspx) | *Dataset* |
 | Transportation Appeal Tribunal of Canada | [Link](http://www.tatc.gc.ca/pd-cp/contract.php?lang=e) | *Open* |
 | Transportation Safety Board of Canada | [Link](http://www.tsb.gc.ca/eng/divulgation-disclosure/contrats-contracts/index.asp) | *Open* |
-| Treasury Board of Canada Secretariat | [Link](http://www.tbs-sct.gc.ca/pd-dp/dc/index-eng.asp) | [@toobs2017](https://github.com/toobs2017) |
+| Treasury Board of Canada Secretariat | [Link](http://www.tbs-sct.gc.ca/pd-dp/dc/index-eng.asp) | Parsed |
 | Veterans Affairs Canada | [Link](http://www.veterans.gc.ca/eng/department/dco10k) | *Dataset* |
 | Veterans Review and Appeal Board Canada | [Link](http://www.vrab-tacra.gc.ca/Proactive-Divulgation/Contracts-contrats-eng.cfm) | *Dataset* |
 | Western Economic Diversification Canada | [Link](http://www.wd.gc.ca/eng/112.asp) | *Open* |
