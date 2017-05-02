@@ -80,7 +80,7 @@ If the department is in the dataset, we can assign Dataset instead of Open.
 | Public Service Staffing Tribunal | [Link](http://www.psst-tdfp.gc.ca/article.asp?id=2403) | *Open* |
 | Public Works and Government Services Canada | [Link](http://www.tpsgc-pwgsc.gc.ca/proactive/contrats-contracts/index-eng.html) | Parsed |
 | RCMP External Review Committee | [Link](http://www.erc-cee.gc.ca/cnt/trnsprnc/cntrcts/index-eng.aspx) | *Open* |
-| Royal Canadian Mounted Police (RCMP) | [Link](http://www.rcmp-grc.gc.ca/en/disclosure-contracts) | *Open* |
+| Royal Canadian Mounted Police (RCMP) | [Link](http://www.rcmp-grc.gc.ca/en/disclosure-contracts) | @lchski |
 | Secretary to the Governor General, Office of the | [Link](http://www.gg.ca/document.aspx?id=13879&lan=eng) | *Open* |
 | Service Canada | [Link](http://disclosure.servicecanada.gc.ca/introductioncdn-eng.jsp?site=3&section=2) | Parsed |
 | Shared Services Canada | [Link](http://open.canada.ca/en/search/contracts?f%5B0%5D=org_name_en%3AShared%20Services%20Canada) | *Dataset* |
