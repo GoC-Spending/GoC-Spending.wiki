@@ -30,6 +30,8 @@ USA
 * http://www.usgovernmentspending.com/
 * http://fedspendingtransparency.github.io/get-involved/
 * https://github.com/fedspendingtransparency
+* https://github.com/munirent/openprocure
+* http://openprocure.us/
 
 UK
 * http://www.ukpublicspending.co.uk/
