@@ -29,6 +29,7 @@ Goals we have:
     * Ties to election donations??
 * Are there suspicious contracts?
 * How much year-end spending is there?
+* Find out instances where multiple government departments are purchasing the same product.
 
 Audience:
 * Government
