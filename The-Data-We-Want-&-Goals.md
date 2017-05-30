@@ -27,6 +27,20 @@ Goals we have:
     * Changes over time
     * By electoral riding and by party
     * Ties to election donations??
+* Are there suspicious contracts?
+* How much year-end spending is there?
+
+Audience:
+* Government
+* Canadian organizations who want to sell to government
+* Canadian businesses that are re-sellers of USA products (or their competition)
+* Industry Selling to Government
+    * Big companies
+    * Open-source
+    * Networking
+    * Software
+  
+
 
 
 
