@@ -27,13 +27,14 @@ Local News
 
 USA
 * https://www.usaspending.gov/Pages/Default.aspx
-* https://itdashboard.gov/
-* http://it-dashboard.sourceforge.net/
-* http://www.usgovernmentspending.com/
+* https://itdashboard.gov - USA Government
+* http://it-dashboard.sourceforge.net
+* http://www.usgovernmentspending.com
 * http://fedspendingtransparency.github.io/get-involved/
 * https://github.com/fedspendingtransparency
 * https://github.com/munirent/openprocure
-* http://openprocure.us/
+* http://openprocure.us
+* https://www.usafacts.org - Steve Ballmer
 
 UK
 * http://www.ukpublicspending.co.uk/
