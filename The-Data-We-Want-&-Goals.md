@@ -30,6 +30,7 @@ Goals we have:
 * Are there suspicious contracts?
 * How much year-end spending is there?
 * Find out instances where multiple government departments are purchasing the same product.
+* What are the connections across contracts, industry actors and government actors (network/graph analysis)
 
 Audience:
 * Government
