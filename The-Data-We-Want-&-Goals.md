@@ -6,6 +6,9 @@ Questions we want to answer:
 * How much money has each vendor received?
 * Are there suspicious contracts?
 * How much year-end spending is there? (aka: When is money spent during a year?)
+* Do contracts always get amended to higher values? Or do contracts ever reduce in value with time?
+* How many contracts are less than $25,000? (sole source limit)
+* What is the earliest quarter with contracts published for each department?
 
 Data we want:
 
