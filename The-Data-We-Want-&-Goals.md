@@ -2,7 +2,7 @@ Questions we want to answer:
 
 * What vendors receive government contracts?
 * Who are the top vendors by department?
-* Who are the top vendors by accounting code?
+* Who are the top vendors by [object code](https://github.com/GoC-Spending/Gov-wide-Chart-of-Accounts)?
 * How much money has each vendor received?
 * How much year-end spending is there? (aka: When is money spent during a year?)
 * Do contracts always get amended to higher values? Or do contracts ever reduce in value with time?
@@ -51,6 +51,4 @@ Audience:
     * Networking
     * Software
   
-
-
 
