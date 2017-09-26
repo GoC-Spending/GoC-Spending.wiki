@@ -1,3 +1,12 @@
+Questions we want to answer:
+
+* What vendors receive government contracts?
+* Who are the top vendors by department?
+* Who are the top vendors by accounting code?
+* How much money has each vendor received?
+* Are there suspicious contracts?
+* How much year-end spending is there? (aka: When is money spent during a year?)
+
 Data we want:
 
 * Company: Legal Name
@@ -27,8 +36,6 @@ Goals we have:
     * Changes over time
     * By electoral riding and by party
     * Ties to election donations??
-* Are there suspicious contracts?
-* How much year-end spending is there?
 * Find out instances where multiple government departments are purchasing the same product.
 * What are the connections across contracts, industry actors and government actors (network/graph analysis)
 
@@ -42,7 +49,6 @@ Audience:
     * Networking
     * Software
   
-
 
 
 
