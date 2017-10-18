@@ -8,6 +8,7 @@ Questions we want to answer:
 * Do contracts always get amended to higher values? Or do contracts ever reduce in value with time?
 * How many contracts are less than $25,000? (sole source limit)
 * What is the earliest quarter with contracts published for each department?
+* What's the context of an expenditure? Sure it's big, but is this normal (for its category, for the vendor, for the department)? How has this changed with time? 
 
 Data we want:
 
@@ -51,4 +52,3 @@ Audience:
     * Networking
     * Software
   
-
